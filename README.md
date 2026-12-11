@@ -83,7 +83,7 @@ The room is optional. The council runs the same in Claude Code without it.
 When you run `/roast-room`, the Chair reads your question and recommends a council from every advisor you have, with one line on why each one fits. You pick:
 
 - **Recommended board**: the five to seven advisors the Chair picked for this question.
-- **Default board**: your usual seven.
+- **Default board**: your usual eight.
 - **Everyone**: all of them, when you have nine or fewer.
 - **Other**: type changes, like "recommended, but add Naval and drop Wickman".
 
@@ -150,7 +150,7 @@ Run `npm start`, open http://localhost:4730, and click **Past sessions**. Three 
 - **Each seat scores every option**, weighted by how much that seat's pillar matters to your decision. The Chair caps the verdict when a seat flags ruin risk, and it forces a real argument when everyone agrees too fast.
 - **The room only watches.** As the Chair works, it writes each step to `sessions/`, and the app plays those files back. Between rounds it shows which round is running, how long it has been, and what each advisor is weighing. The room makes no AI calls of its own.
 - **Every council is saved** in `sessions/`. Past sessions replays any of them and downloads its PDF.
-- **Usage:** a full council is three sub-agent runs per seat (21 for seven), so it takes a real bite out of your plan's usage. Use `--quick` for small calls.
+- **Usage:** a full council is three sub-agent runs per seat (24 for eight), so it takes a real bite out of your plan's usage. Use `--quick` for small calls.
 
 ## Optional: let the room run councils itself
 

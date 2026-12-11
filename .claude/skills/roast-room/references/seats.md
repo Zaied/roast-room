@@ -56,5 +56,6 @@ On-call seats (in `roster.json`, off the default board; the Chair recommends the
 - Elon (question the requirement, delete the step, attack the bottleneck now) against Wickman (give every process an owner and a cadence) and Buffett (keep cash, wait for the fat pitch). Elon and Graham agree on speed and split on whether a launch counts before the delivery system scales.
 - Elon's aggressive dates are for the team, not for customers or lenders; Martell and Leila own what his pace costs the people.
 - Leila Hormozi and Alex Hormozi are different seats and different people. Name them "Leila" and "Hormozi".
+- Prince (own the layer that sets your costs, give the commodity away, charge for the intelligence on top) against Buffett (avoid capital-heavy builds) and Hormozi (premium offers over free tiers and cost-based pricing). Prince and Naval agree on owning the asset and split on whether owning means capex. Prince and Elon agree on cutting cost per unit and split on whether to build the layer yourself or partner with the giants who already run it.
 
 If Round 1 comes back unanimous, the Chair should be suspicious and press the seat whose pillar is most at risk in Round 2.

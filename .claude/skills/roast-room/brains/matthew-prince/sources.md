@@ -1,0 +1,86 @@
+# Sources: Matthew Prince
+
+80 sources (63 web, 16 video, 1 pdf), 455,943 words. Video dates are upload dates. Every quote in this brain carries one of these ids.
+
+Format: id | title | url | date | words
+
+- S001 | A Letter from Matthew Prince and Michelle Zatlyn | https://blog.cloudflare.com/founders-letter/ | 2019-09-13 | 1763
+- S002 | Cloudflare's 2020 Annual Founders' Letter | https://blog.cloudflare.com/a-letter-from-cloudflares-founders-2020/ | 2020-09-27 | 1834
+- S003 | Cloudflare's 2021 Annual Founders' Letter | https://blog.cloudflare.com/cloudflares-annual-founders-letter-2021/ | 2021-09-26 | 1268
+- S004 | Cloudflare’s 2022 Annual Founders’ Letter | https://blog.cloudflare.com/cloudflares-annual-founders-letter-2022/ | 2022-09-25 | 2359
+- S005 | Cloudflare’s 2023 Annual Founders’ Letter | https://blog.cloudflare.com/cloudflares-annual-founders-letter-2023/ | 2023-09-27 | 1506
+- S006 | Cloudflare’s 2024 Annual Founders’ Letter | https://blog.cloudflare.com/cloudflare-2024-annual-founders-letter/ | 2024-09-22 | 1114
+- S007 | Cloudflare’s 2025 Annual Founders’ Letter | https://blog.cloudflare.com/cloudflare-2025-annual-founders-letter/ | 2025-09-21 | 2348
+- S008 | Cloudflare’s 2026 Annual Founders’ Letter | https://blog.cloudflare.com/cloudflares-2026-annual-founders-letter/ | 2026-09-27 | 1103
+- S009 | Building For The Future | https://blog.cloudflare.com/building-for-the-future/ | 2026-05-07 | 914
+- S010 | Content Independence Day: no AI crawl without compensation! | https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/ | 2025-07-01 | 899
+- S011 | Adjusting pricing, introducing annual plans, and accelerating innovation | https://blog.cloudflare.com/adjusting-pricing-introducing-annual-plans-and-accelerating-innovation/ | 2022-11-30 | 1177
+- S012 | Cloudflare's abuse policies & approach | https://blog.cloudflare.com/cloudflares-abuse-policies-and-approach/ | 2022-08-31 | 2637
+- S013 | Blocking Kiwifarms | https://blog.cloudflare.com/kiwifarms-blocked/ | 2022-09-03 | 781
+- S014 | Welcome to Cloudflare’s Impact Week | https://blog.cloudflare.com/welcome-to-cloudflares-impact-week/ | 2022-12-11 | 1355
+- S015 | Celebrating 10 years of Project Galileo | https://blog.cloudflare.com/celebrating-10-years-of-project-galileo/ | 2024-06-12 | 2452
+- S016 | What Cloudflare is doing to keep the Open Internet flowing into Russia and keep attacks from getting out | https://blog.cloudflare.com/what-cloudflare-is-doing-to-keep-the-open-internet-flowing-into-russia-and-keep-attacks-from-getting-out/ | 2022-04-03 | 1611
+- S017 | Why We Terminated Daily Stormer | https://blog.cloudflare.com/why-we-terminated-daily-stormer/ | 2017-08-16 | 1231
+- S018 | Terminating Service for 8Chan | https://blog.cloudflare.com/terminating-service-for-8chan/ | 2019-08-05 | 1381
+- S019 | AWS’s Egregious Egress | https://blog.cloudflare.com/aws-egregious-egress/ | 2021-07-23 | 1737
+- S020 | Introducing the Bandwidth Alliance: sharing the benefits of interconnected networks | https://blog.cloudflare.com/bandwidth-alliance/ | 2018-09-26 | 1669
+- S021 | The Relative Cost of Bandwidth Around the World | https://blog.cloudflare.com/the-relative-cost-of-bandwidth-around-the-world/ | 2014-08-26 | 2258
+- S022 | Introducing Universal SSL | https://blog.cloudflare.com/introducing-universal-ssl/ | 2014-09-29 | 1976
+- S023 | Announcing 1.1.1.1: the fastest, privacy-first consumer DNS service | https://blog.cloudflare.com/announcing-1111/ | 2018-04-01 | 2176
+- S024 | Unmetered Mitigation: DDoS Protection Without Limits | https://blog.cloudflare.com/unmetered-mitigation/ | 2017-09-25 | 825
+- S025 | The Trouble with Tor | https://blog.cloudflare.com/the-trouble-with-tor/ | 2016-03-30 | 2409
+- S026 | Introducing Cloudflare Stream: Fixing the Streaming Video Market | https://blog.cloudflare.com/introducing-cloudflare-stream/ | 2017-09-27 | 1022
+- S027 | Introducing Cloudflare Registrar: Domain Registration You Can Love | https://blog.cloudflare.com/cloudflare-registrar/ | 2018-09-27 | 1618
+- S028 | Introducing Cloudflare for Teams | https://blog.cloudflare.com/introducing-cloudflare-for-teams/ | 2020-01-07 | 4112
+- S029 | Introducing WARP: fixing mobile Internet performance and security | https://blog.cloudflare.com/1111-warp-better-vpn/ | 2019-04-01 | 3125
+- S030 | Standing Up to a Dangerous New Breed of Patent Troll | https://blog.cloudflare.com/standing-up-to-a-dangerous-new-breed-of-patent-troll/ | 2017-11-05 | 4490
+- S031 | Cloudflare outage on November 18, 2025 | https://blog.cloudflare.com/18-november-2025-outage/ | 2025-11-18 | 2958
+- S032 | Major data center power failure (again): Cloudflare Code Orange tested | https://blog.cloudflare.com/major-data-center-power-failure-again-cloudflare-code-orange-tested/ | 2024-04-08 | 2296
+- S033 | Post mortem on the Cloudflare Control Plane and Analytics Outage | https://blog.cloudflare.com/post-mortem-on-cloudflare-control-plane-and-analytics-outage/ | 2023-11-04 | 3288
+- S034 | Thanksgiving 2023 security incident | https://blog.cloudflare.com/thanksgiving-2023-security-incident/ | 2024-02-01 | 2879
+- S035 | Quantifying the Impact of "Cloudbleed" | https://blog.cloudflare.com/quantifying-the-impact-of-cloudbleed/ | 2017-03-01 | 3932
+- S036 | The DDoS that almost broke the Internet | https://blog.cloudflare.com/the-ddos-that-almost-broke-the-internet/ | 2013-03-27 | 2070
+- S037 | The DDoS That Knocked Spamhaus Offline (And How We Mitigated It) | https://blog.cloudflare.com/the-ddos-that-knocked-spamhaus-offline-and-ho/ | 2013-03-20 | 1942
+- S038 | The mechanics of a sophisticated phishing scam and how we stopped it | https://blog.cloudflare.com/2022-07-sms-phishing-attacks/ | 2022-08-09 | 2139
+- S039 | Automatically replacing polyfill.io links with Cloudflare’s mirror for a safer Internet | https://blog.cloudflare.com/automatically-replacing-polyfill-io-links-with-cloudflares-mirror-for-a-safer-internet/ | 2024-06-26 | 1339
+- S040 | Cloudflare, Inc. (NET) Q1 2020 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2020/05/08/cloudflare-inc-net-q1-2020-earnings-call-transcrip.aspx | 2020-05-08 | 9933
+- S041 | Cloudflare Inc (NET) Q3 2021 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2021/11/05/cloudflare-inc-net-q3-2021-earnings-call-transcrip/ | 2021-11-05 | 11053
+- S042 | Cloudflare, Inc. (NET) Q4 2021 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2022/02/11/cloudflare-inc-net-q4-2021-earnings-call-transcrip/ | 2022-02-11 | 10207
+- S043 | Cloudflare, Inc. (NET) Q1 2022 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2022/05/06/cloudflare-inc-net-q1-2022-earnings-call-transcrip/ | 2022-05-06 | 10424
+- S044 | Cloudflare, Inc. (NET) Q2 2022 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2022/08/05/cloudflare-inc-net-q2-2022-earnings-call-transcrip/ | 2022-08-05 | 10483
+- S045 | Cloudflare, Inc. (NET) Q3 2022 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2022/11/03/cloudflare-inc-net-q3-2022-earnings-call-transcrip/ | 2022-11-04 | 10611
+- S046 | Cloudflare (NET) Q4 2022 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2023/02/09/cloudflare-net-q4-2022-earnings-call-transcript/ | 2023-02-10 | 9773
+- S047 | Cloudflare (NET) Q1 2023 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2023/04/28/cloudflare-net-q1-2023-earnings-call-transcript/ | 2023-04-28 | 9337
+- S048 | Cloudflare (NET) Q2 2023 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2023/08/03/cloudflare-net-q2-2023-earnings-call-transcript/ | 2023-08-04 | 9610
+- S049 | Cloudflare (NET) Q3 2023 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2023/11/03/cloudflare-net-q3-2023-earnings-call-transcript/ | 2023-11-03 | 10141
+- S050 | Cloudflare (NET) Q1 2024 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2024/05/02/cloudflare-net-q1-2024-earnings-call-transcript/ | 2024-05-03 | 10879
+- S051 | Cloudflare (NET) Q2 2024 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2024/08/02/cloudflare-net-q2-2024-earnings-call-transcript/ | 2024-08-02 | 9326
+- S052 | Cloudflare (NET) Q3 2024 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2024/11/07/cloudflare-net-q3-2024-earnings-call-transcript/ | 2024-11-08 | 8873
+- S053 | Cloudflare (NET) Q4 2024 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2025/02/07/cloudflare-net-q4-2024-earnings-call-transcript/ | 2025-02-07 | 9434
+- S054 | Cloudflare (NET) Q3 2025 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2025/10/31/cloudflare-net-q3-2025-earnings-call-transcript | 2025-10-31 | 10474
+- S055 | Cloudflare NET Q1 2026 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2026/05/07/cloudflare-net-q1-2026-earnings-call-transcript/ | 2026-05-07 | 8857
+- S056 | An Interview with Cloudflare Founder and CEO Matthew Prince About Internet History and Pay-per-crawl | https://stratechery.com/2025/an-interview-with-cloudflare-founder-and-ceo-matthew-prince-about-internet-history-and-pay-per-crawl/ | 2025-09-04 | 12620
+- S061 | Why Cloudflare CEO Matthew Prince is the internet’s unlikely defender | https://www.theverge.com/e/23885440 | 2024-04-08 | 13721
+- S062 | Bernard L. Schwartz Annual Lecture With Matthew Prince of Cloudflare / Council on Foreign Relations | https://www.cfr.org/event/bernard-l-schwartz-annual-lecture-matthew-prince-cloudflare | 2025-04-25 | 11811
+- S063 | CloudFlare’s Matthew Prince: Building A Better Internet | https://readwrite.com/?p=11269 | 2014-07-28 | 3704
+- S064 | Why this $21 billion web giant loves giving away its product for free | https://www.forbes.com.au/news/entrepreneurs/cloudflare-freemium-model | 2023-08-27 | 878
+- S065 | Matthew Prince: The Two Biggest Mistakes Every Founder Makes / E1072 | https://www.youtube.com/watch?v=eXq_IRcykao | 2023-10-16 | 13545
+- S066 | Cloudflare CEO: We're Ready To Block Millions of Websites From AI: With Matthew Prince | https://www.youtube.com/watch?v=_VE7LHqmaB0 | 2026-09-02 | 10819
+- S068 | Matthew Prince (Co-founder & CEO of Cloudflare) | https://www.youtube.com/watch?v=OLm5IP6UyYs | 2025-09-24 | 14417
+- S069 | Democratizing Web Traffic with Cloudflare's C.E.O. / Interview | https://www.youtube.com/watch?v=8W17UqoKpjw | 2025-08-04 | 6225
+- S070 | Cloudflare CEO on AI’s internet takeover | https://www.youtube.com/watch?v=2WZuLzL8zT8 | 2026-08-31 | 12016
+- S071 | Cloudflare CEO: Need to monetize the AI-driven web | https://www.youtube.com/watch?v=CEqQsVpPEgA | 2025-07-01 | 1362
+- S072 | Protecting the Open Web in the Age of AI | https://www.youtube.com/watch?v=NTRKm6MFqk4 | 2026-11-10 | 1233
+- S074 | Cloudflare CEO Prince on Security and Internet Future | https://www.youtube.com/watch?v=lozF4v7qF3c | 2025-10-21 | 2920
+- S075 | Cloudflare CEO: How AI Crawlers Are Destroying the Free Web | https://www.youtube.com/watch?v=UN47z_opfmo | 2026-06-25 | 17570
+- S076 | Cloudflare CEO on what's behind recent tech outages | https://www.youtube.com/watch?v=XC9wd9w4Mt0 | 2026-11-18 | 870
+- S077 | Cloudflare (NET) Q4 2025 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2026/02/10/cloudflare-net-q4-2025-earnings-call-transcript/ | 2026-02-10 | 10245
+- S078 | Cloudflare (NET) Q3 2026 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2026/11/06/cloudflare-net-q3-2026-earnings-call-transcript/ | 2026-11-06 | 11676
+- S079 | Cloudflare (NET) Q4 2023 Earnings Call Transcript / The Motley Fool | https://www.fool.com/earnings/call-transcripts/2024/02/09/cloudflare-net-q4-2023-earnings-call-transcript/ | 2024-02-09 | 10263
+- S080 | corrected transcript cloudflare inc net us q1 2025 earnings  | https://cloudflare.net/files/doc_financials/2025/q1/CORRECTED-TRANSCRIPT_-Cloudflare-Inc-NET-US-Q1-2025-Earnings-Call-8-May-2025-5_00-PM-ET.pdf | 2025 | 9746
+- S081 | Summer Replay - Cutting Cloud Costs at Cloudflare with Matthew Prince | https://www.youtube.com/watch?v=xiv2ZSntquk | 2024-07-30 | 9059
+- S082 | Inside the collapse of the internet economy (and what comes next) | https://www.youtube.com/watch?v=Z9A2oEBKfVI | 2025-10-08 | 9332
+- S083 | “AI Will Break the Internet”: Cloudflare CEO’s Big Prediction | https://www.youtube.com/watch?v=R4iZzfhSHSQ | 2025-08-28 | 16620
+- S084 | We're literally building our own network: Cloudflare CEO | https://www.youtube.com/watch?v=g2fw_GQs9PQ | 2020-11-25 | 926
+- S085 | Cloudflare CEO Predicts AI Agents Will Outnumber Humans 1,000-to-1 | https://www.youtube.com/watch?v=HWheP8hYsKk | 2026-06-10 | 7043
+- S086 | Cloudflare CEO Matthew Prince and Nous CEO Dillon Rollnick on who owns the internet in the age of AI | https://www.youtube.com/watch?v=tX3DkdxAe5c | 2026-10-22 | 9914
